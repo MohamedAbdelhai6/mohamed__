@@ -1,0 +1,46 @@
+body {
+  background: linear-gradient(135deg, #2856e3, #043754);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.welcome-box {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 40px;
+  border-radius: 15px;
+  backdrop-filter: blur(8px);
+  text-align: center;
+  width: 400px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+p {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.btn-custom {
+  margin-top: 20px;
+  background: #fff;
+  color: #333;
+  font-weight: bold;
+  padding: 10px 25px;
+  border-radius: 30px;
+  transition: 0.3s;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-custom:hover {
+  transform: scale(1.05);
+  background: #0040ff;
+}
